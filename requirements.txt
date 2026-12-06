@@ -1,5 +1,5 @@
 # Runtime dependencies, pinned for reproducible release builds (updated by Dependabot)
-ucapi==0.7.0
+ucapi==0.8.0
 ucapi-framework==1.9.8
 pyee==13.0.1
 
